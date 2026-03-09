@@ -32,7 +32,7 @@ public class LionTest {
     void doesHaveManeWrongSexValueException(){
         Exception exception = assertThrows(Exception.class, () -> new Lion("M"));
         assertEquals("Используйте допустимые значения пола животного - самец или самка", exception.getMessage());
-    };
+    }
     @Test
     void getKittensCountReturnExpectedValue() {
         FelineInterface feline = mock(FelineInterface.class);

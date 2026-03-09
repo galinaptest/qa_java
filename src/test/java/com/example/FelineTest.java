@@ -13,27 +13,27 @@ public class FelineTest {
         Feline feline=new Feline();
         List<String> actual = feline.eatMeat();
         assertEquals(List.of("Животные", "Птицы", "Рыба"),actual);
-    };
+    }
 
     @Test
     void getFamilyFelineResultFeline(){
         Feline feline = new Feline();
      String actual = feline.getFamily();
      assertEquals("Кошачьи",actual);
-    };
+    }
     @Test
     void getKittensCountResult(){
         Feline feline = new Feline();
         int actual = feline.getKittens();
         assertEquals(1,actual);
-    };
+    }
     @Test
     void getKittensMethodWithParameterCount(){
         Feline feline = new Feline();
         int kittensCount = 3;
         int actual = feline.getKittens(kittensCount);
         assertEquals(kittensCount, actual);
-    };
+    }
     @Test
     void getKittensCountUsageMethodWithParameter(){
         Feline feline = new Feline();
@@ -43,5 +43,5 @@ public class FelineTest {
         spyFeline.getKittens();
         verify(spyFeline).getKittens(expectedKittensCount);
 
-    };
+    }
 }

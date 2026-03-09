@@ -14,7 +14,7 @@ public class CatTest {
         Cat cat= new Cat(feline);
         String actual = cat.getSound();
         assertEquals("Мяу",actual);
-    };
+    }
     @Test
     void getFoodListResult() throws Exception {
         Feline feline=mock(Feline.class);
@@ -22,5 +22,5 @@ public class CatTest {
         Cat cat = new Cat(feline);
         List<String> actual = cat.getFood();
         assertEquals(List.of("Животные", "Птицы", "Рыба"),actual);
-    };
+    }
 }
