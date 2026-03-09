@@ -18,5 +18,5 @@ public class LionParameterizedTest {
         Lion lion=new Lion(sex);
         boolean actual = lion.doesHaveMane();
         assertEquals(expected,actual);
-    };
+    }
 }
